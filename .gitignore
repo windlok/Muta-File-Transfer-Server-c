@@ -1,0 +1,10 @@
+# Derlenmis dosyalar
+*.exe
+*.o
+*.obj
+
+# Demo dosyalar (client tarafindan olusturulan)
+demo_*
+
+# VS Code ayarlari
+.vscode/

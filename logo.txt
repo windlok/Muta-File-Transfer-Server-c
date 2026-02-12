@@ -1,0 +1,97 @@
+========================================
+       MUTA SERVER - TEST DOSYASI
+========================================
+
+Bu dosya, MutaServer'in dosya transfer
+ozelligini test etmek icin olusturuldu.
+
+--- TEST VERILERI ---
+
+Satirlar:
+1. Birinci satir - Merhaba Dunya!
+2. Ikinci satir - Socket programlama ogreniyor.
+3. Ucuncu satir - TCP/IP ile dosya transferi.
+4. Dorduncu satir - Client-Server mimarisi.
+5. Besinci satir - Winsock2 kutuphanesi.
+6. Altinci satir - malloc ve free bellek yonetimi.
+7. Yedinci satir - fread ve fwrite dosya islemleri.
+8. Sekizinci satir - htonl ve ntohl byte sirasi.
+9. Dokuzuncu satir - Big-endian ve Little-endian.
+10. Onuncu satir - AF_INET IPv4 adresleme.
+
+--- OZEL KARAKTERLER ---
+
+Turkce: cCgGoOuUiIsS
+Semboller: @#$%^&*()_+-={}[]|:;<>?,./~
+Sayilar: 0123456789 3.14159 2.71828
+Tire: ----------------------------------------
+
+--- LOREM IPSUM ---
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+Duis aute irure dolor in reprehenderit in voluptate velit esse.
+Excepteur sint occaecat cupidatat non proident, sunt in culpa.
+Curabitur pretium tincidunt lacus. Nulla gravida orci a odio.
+Nullam varius, turpis et commodo pharetra, est eros bibendum elit.
+Nam nec tellus a odio tincidunt auctor a ornare odio.
+
+--- NOTLAR ---
+
+Server Adresi: 127.0.0.1
+Port Numarasi: 8081
+Protokol: TCP (SOCK_STREAM)
+Dosya Modu: Binary (rb/wb)
+Bellek Yonetimi: malloc/free
+Byte Sirasi: Network byte order (big-endian)
+
+--- SAYISAL VERI TABLOSU ---
+
+ID  | Deger   | Aciklama
+----|---------|------------------
+001 | 1024    | 1 KB
+002 | 2048    | 2 KB
+003 | 4096    | 4 KB
+004 | 8192    | 8 KB
+005 | 16384   | 16 KB
+006 | 32768   | 32 KB
+007 | 65536   | 64 KB
+008 | 131072  | 128 KB
+009 | 262144  | 256 KB
+010 | 524288  | 512 KB
+
+--- ALFABE ---
+
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+abcdefghijklmnopqrstuvwxyz
+0123456789
+
+--- TEKRAR EDEN PATTERN ---
+
+MutaServer MutaServer MutaServer MutaServer
+SocketSocket SocketSocket SocketSocket
+TCP-IP TCP-IP TCP-IP TCP-IP TCP-IP TCP-IP
+####################################
+************************************
+====================================
+
+--- UZUN PARAGRAF ---
+
+Ag programlama, bilgisayarlar arasinda veri iletisimini saglayan
+yazilimlarin gelistirilmesi surecidir. Bu surecte socket kavrami
+temel bir rol oynar. Socket, iki program arasinda cift yonlu
+iletisim kanali olusturan bir ag ucnoktasidir. TCP protokolu,
+guvenilir ve sirali veri aktarimi saglarken, UDP protokolu daha
+hizli ancak guvenilirlik garantisi olmayan bir iletisim sunar.
+Client-server mimarisinde, server belirli bir portu dinler ve
+gelen baglanti isteklerini kabul eder. Client ise server'in
+IP adresine ve portuna baglanarak iletisimi baslatir.
+Dosya transferi sirasinda, once dosya boyutu gonderilir,
+ardindan dosya icerigi parcalar halinde aktarilir.
+Bu yontem buyuk dosyalarin guvenli bir sekilde
+transfer edilmesini saglar.
+
+========================================
+     TEST DOSYASI SONU - BASARILAR!
+======================================== 
